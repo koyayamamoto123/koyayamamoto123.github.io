@@ -143,6 +143,19 @@
       <div class="grid grid--2">
         <!-- EDIT each project: description, tags, and links (replace # with real URLs) -->
         <article class="project reveal">
+          <div class="project__media" style="--g1:#2a1b4a; --g2:#0e3a4a;">🎯</div>
+          <div class="project__body">
+            <h3>Covariance-Steering Tube MPC with Online Drift Estimation</h3>
+            <p>Tube MPC that treats the ancillary feedback gain as a decision variable: a convex covariance-steering SDP squeezes the tube thin in the active-constraint direction, while a constant unknown drift is carried as an augmented state and learned online by a Kalman filter. On a unicycle avoiding two obstacles it cuts the maximum constraint backoff by 65% at 26% lower control effort than a fixed-gain LQR tube, and completes 500 closed-loop trials without collision at 18% lower cost.</p>
+            <div class="tags"><span>Tube MPC</span><span>Covariance Steering</span><span>Kalman Filter</span></div>
+            <div class="project__links">
+              <a href="#pub-cs-tube" class="paper-jump">Paper ↓</a>
+              <a href="#" class="slides-link" data-folder="assets/slides/cs-tube-mpc">Slides ▸</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
           <div class="project__media" style="--g1:#101b4a; --g2:#2a1b5a;">🪐</div>
           <div class="project__body">
             <h3>Uncertainty Propagation with Complex-Step STTs</h3>
@@ -330,6 +343,12 @@
       <ol class="pubs">
         <!-- To add a PDF: put the file in assets/ and add
              <a href="assets/paper.pdf" target="_blank" rel="noopener">PDF</a> -->
+        <li class="pub reveal" id="pub-cs-tube">
+          <h3 class="pub__title">Constraint-Aligned Covariance Steering for Tube Model Predictive Control with Online Drift Estimation</h3>
+          <p class="pub__authors"><b>K. Yamamoto</b>, E. Taheri, J. L. Junkins</p>
+          <p class="pub__venue"><em>IEEE Control Systems Letters (L-CSS)</em>. <span class="pub__badge">Accepted · to appear</span></p>
+        </li>
+
         <li class="pub reveal" id="pub-cx-stt">
           <h3 class="pub__title">Uncertainty Propagation with Complex-Step State Transition Tensors for Perturbed Orbital Dynamics</h3>
           <p class="pub__authors"><b>K. Yamamoto</b>, J. L. Junkins, S. Shrivastava</p>
